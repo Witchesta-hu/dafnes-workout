@@ -40,22 +40,22 @@ const days = [
 
 const exerciseMedia={
   'Hip Thrust':{photo:'assets/hip-thrust.png',video:'https://www.youtube.com/watch?v=pF17m_CXfL0'},
-  'Leg Press':{photo:'assets/leg-press.jpg',video:'https://www.youtube.com/watch?v=cDGOn-yfKJA'},
-  'Chest Press':{photo:'assets/chest-press.jpg',video:'https://www.youtube.com/watch?v=lRo9zZ7EwpM'},
-  'Lat Machine':{photo:'assets/lat-machine.jpg',video:'https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/lat-pull-down/vid-20084683'},
-  'Hip Abduction Machine':{photo:'assets/hip-abduction.jpg',video:'https://seqd.app/exercises/hip-abduction-machine/'},
-  'Plank':{photo:'assets/plank.jpg',video:'https://notbroken.io/videos/forearm-plank-form/index.html'},
+  'Leg Press':{photo:'leg-press.jpg',video:'https://www.youtube.com/watch?v=cDGOn-yfKJA'},
+  'Chest Press':{photo:'chest-press.jpg',video:'https://www.youtube.com/watch?v=lRo9zZ7EwpM'},
+  'Lat Machine':{photo:'lat-machine.jpg',video:'https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/lat-pull-down/vid-20084683'},
+  'Hip Abduction Machine':{photo:'hip-abduction.jpg',video:'https://seqd.app/exercises/hip-abduction-machine/'},
+  'Plank':{photo:'plank.jpg',video:'https://notbroken.io/videos/forearm-plank-form/index.html'},
   'Romanian Deadlift':{photo:'assets/romanian-deadlift.png',video:'https://www.youtube.com/watch?v=V8Hdl1FiNt4'},
-  'Bulgarian Split Squat':{photo:'assets/bulgarian-split-squat.jpg',video:'https://www.youtube.com/watch?v=hbw7hdyOpq0'},
-  'Seated Cable Row':{photo:'assets/seated-cable-row.jpg',video:'https://www.youtube.com/watch?v=CsROhQ1onAg'},
-  'Shoulder Press':{photo:'assets/shoulder-press.jpg',video:'https://seqd.app/exercises/machine-shoulder-press/'},
-  'Leg Curl':{photo:'assets/leg-curl.jpg',video:'https://app.instructorjp.com/exercises/seated_leg_curl_machine'},
-  'Dead Bug':{photo:'assets/dead-bug.jpg',video:'https://www.youtube.com/watch?v=bxn9FBrt4-A'},
+  'Bulgarian Split Squat':{photo:'bulgarian-split-squat.jpg',video:'https://www.youtube.com/watch?v=hbw7hdyOpq0'},
+  'Seated Cable Row':{photo:'seated-cable-row.jpg',video:'https://www.youtube.com/watch?v=CsROhQ1onAg'},
+  'Shoulder Press':{photo:'shoulder-press.jpg',video:'https://seqd.app/exercises/machine-shoulder-press/'},
+  'Leg Curl':{photo:'leg-curl.jpg',video:'https://app.instructorjp.com/exercises/seated_leg_curl_machine'},
+  'Dead Bug':{photo:'dead-bug.jpg',video:'https://www.youtube.com/watch?v=bxn9FBrt4-A'},
   'Smith Machine Squat':{photo:'assets/smith-squat.png',video:'https://forgepr.app/exercises/smith-machine-squat/'},
-  'Dumbbell Step-Up':{photo:'assets/step-up.jpg',video:'https://www.youtube.com/watch?v=URHdW9js6DM'},
-  'Cable Glute Kickback':{photo:'assets/cable-glute-kickback.jpg',video:'https://www.youtube.com/watch?v=5jJNfIlKTmg'},
-  'Incline Chest Press':{photo:'assets/incline-chest-press.jpg',video:'https://www.youtube.com/watch?v=VesHgJR14E8'},
-  'Lateral Raises':{photo:'assets/lateral-raise.jpg',video:'https://www.youtube.com/watch?v=XPPfnSEATJA'}
+  'Dumbbell Step-Up':{photo:'step-up.jpg',video:'https://www.youtube.com/watch?v=URHdW9js6DM'},
+  'Cable Glute Kickback':{photo:'cable-glute-kickback.jpg',video:'https://www.youtube.com/watch?v=5jJNfIlKTmg'},
+  'Incline Chest Press':{photo:'incline-chest-press.jpg',video:'https://www.youtube.com/watch?v=VesHgJR14E8'},
+  'Lateral Raises':{photo:'lateral-raise.jpg',video:'https://www.youtube.com/watch?v=XPPfnSEATJA'}
 };
 for(const day of days)for(const exercise of day.exercises)Object.assign(exercise,exerciseMedia[exercise.name]);
 
