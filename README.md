@@ -24,7 +24,7 @@ Essendo un sito statico, non c’è un server da configurare. Le immagini sono i
 ## Contenuto
 
 - 3 giornate e i 18 esercizi della scheda originale.
-- Panoramica di ogni seduta con esercizi riordinabili e accesso diretto a quello scelto.
+- Panoramica di ogni seduta nell'ordine della scheda e accesso diretto a ogni esercizio.
 - Serie registrate manualmente e contatore per esercizio.
 - Recupero modificabile, pausa, ripresa, azzeramento e segnale sonoro.
 - Timer basato sull’orario reale: il tempo residuo viene ricalcolato quando la pagina torna in primo piano.
@@ -32,4 +32,4 @@ Essendo un sito statico, non c’è un server da configurare. Le immagini sono i
 - Navigazione precedente/successiva e conclusione della seduta anche se si decide di fermarsi prima.
 - Layout adattivo per desktop e smartphone.
 
-Lo stato della sessione vive solo nella pagina aperta e si azzera avviando una nuova seduta. La home spiega in parole semplici il margine di 2–3 ripetizioni (RIR) e i tempi consigliati. Le illustrazioni schematiche sono disegni esplicativi; le fotografie generate mostrano Hip Thrust, Romanian Deadlift e Smith Machine Squat. Non sono stati aggiunti link video non verificati.
+Lo stato della sessione vive solo nella pagina aperta e si azzera avviando una nuova sessione. La home riporta i tempi consigliati e spiega il cedimento tecnico. Ogni esercizio include una foto e un link a una dimostrazione video.
