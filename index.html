@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f5fb" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="La tua scheda di allenamento, semplice da seguire." />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Dafne’s Workout</title>
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <header class="topbar">
+        <button class="brand" id="homeBrand" aria-label="Torna alla home">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 12v8M9 9v14M23 9v14M27 12v8M9 16h14"/></svg></span>
+          <span>Dafne’s <strong>Workout</strong></span>
+        </button>
+        <div class="topbar-right">
+          <button class="quiet-button" id="homeButton">Home</button>
+          <span class="local-note"><span class="live-dot"></span> Solo su questo dispositivo</span>
+        </div>
+      </header>
+      <main id="main" tabindex="-1"></main>
+      <footer class="site-footer"><span>Dafne’s Workout</span><span>Muoviti con calma. Un esercizio alla volta.</span></footer>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js" defer></script>
+  </body>
+</html>
