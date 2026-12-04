@@ -1,4 +1,4 @@
-const CACHE='dafnes-workout-v4';
+const CACHE='dafnes-workout-v5';
 const FILES=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./assets/icon.svg','./assets/home-editorial.png','./assets/hip-thrust.png','./assets/romanian-deadlift.png','./assets/smith-squat.png','./leg-press.jpg','./chest-press.jpg','./lat-machine.jpg','./hip-abduction.jpg','./plank.jpg','./bulgarian-split-squat.jpg','./seated-cable-row.jpg','./shoulder-press.jpg','./leg-curl.jpg','./dead-bug.jpg','./step-up.jpg','./cable-glute-kickback.jpg','./incline-chest-press.jpg','./lateral-raise.jpg'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));

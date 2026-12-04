@@ -419,7 +419,7 @@ svg { display: block; }
   .detail-block { padding-top: 12px; }
   .detail-block h3 { font-size: 14px; }
   .detail-block p, .detail-block ol, .detail-block ul { font-size: 13px; line-height: 1.55; }
-  .session-nav { position: sticky; bottom: 7px; margin: 12px -3px 12px; padding: 6px; }
+  .session-nav { position: static; margin: 14px 0 18px; padding: 0; border: 0; border-radius: 0; background: transparent; backdrop-filter: none; }
   .session-nav .btn { min-height: 42px; font-size: 11px; }
   .site-footer { margin-top: 24px; padding: 18px 0; }
 }
