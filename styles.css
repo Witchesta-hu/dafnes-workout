@@ -440,3 +440,93 @@ svg { display: block; }
   .timer-actions .btn { font-size: 11px; }
   .session-nav .btn { font-size: 10px; padding-inline: 7px; }
 }
+
+/* Edge-to-edge workout photography with a soft fade into the card. */
+.workout-row {
+  grid-template-columns: minmax(190px, 30%) minmax(0, 1fr) auto;
+  gap: 0;
+  padding: 0 18px 0 0;
+  min-height: 164px;
+  overflow: hidden;
+}
+.workout-photo {
+  width: 100%;
+  height: 100%;
+  min-height: 164px;
+  border-radius: 0;
+  object-fit: cover;
+  -webkit-mask-image: linear-gradient(to right, #000 48%, transparent 100%);
+  mask-image: linear-gradient(to right, #000 48%, transparent 100%);
+}
+.workout-row > div { align-self: center; padding: 15px 16px 15px 0; min-width: 0; }
+.workout-row > .btn { margin-left: 12px; }
+.overview-row {
+  grid-template-columns: 44px minmax(0, 1fr) minmax(170px, 25%);
+  gap: 12px;
+  min-height: 132px;
+  padding: 0 0 0 14px;
+  overflow: hidden;
+}
+.overview-number,
+.overview-copy { align-self: center; }
+.overview-copy { padding: 13px 0; }
+.overview-photo {
+  width: 100%;
+  height: 100%;
+  min-height: 132px;
+  border: 0;
+  border-radius: 0;
+  object-fit: cover;
+  -webkit-mask-image: linear-gradient(to left, #000 48%, transparent 100%);
+  mask-image: linear-gradient(to left, #000 48%, transparent 100%);
+}
+
+@media (max-width: 680px) {
+  .workout-row {
+    grid-template-columns: minmax(112px, 36%) minmax(0, 1fr);
+    grid-template-rows: 1fr auto;
+    column-gap: 0;
+    row-gap: 0;
+    padding: 0 12px 12px 0;
+    min-height: 150px;
+  }
+  .workout-photo {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    min-height: 150px;
+  }
+  .workout-row > div { grid-column: 2; grid-row: 1; padding: 14px 0 8px; }
+  .workout-row .btn {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: start;
+    margin: 0 0 0 0;
+    min-height: 36px;
+    padding-inline: 13px;
+  }
+  .overview-row {
+    grid-template-columns: 30px minmax(0, 1fr) minmax(116px, 38%);
+    grid-template-areas: "number copy photo" "number copy photo";
+    gap: 8px;
+    min-height: 120px;
+    padding: 0 0 0 10px;
+  }
+  .overview-number { grid-area: number; width: 28px; height: 28px; }
+  .overview-copy { grid-area: copy; padding: 12px 0; }
+  .overview-copy h3 { font-size: 14px; }
+  .overview-copy p { font-size: 10px; }
+  .overview-photo { grid-area: photo; min-height: 120px; }
+  .overview-open { margin-top: 8px; }
+}
+@media (max-width: 380px) {
+  .workout-row { grid-template-columns: minmax(104px, 37%) minmax(0, 1fr); min-height: 142px; }
+  .workout-photo { min-height: 142px; }
+  .workout-row > div { padding: 12px 0 6px; }
+  .workout-row h3 { font-size: 14px; }
+  .workout-row p { font-size: 10px; }
+  .overview-row { grid-template-columns: 26px minmax(0, 1fr) minmax(104px, 37%); min-height: 112px; gap: 6px; padding-left: 8px; }
+  .overview-number { width: 25px; height: 25px; }
+  .overview-copy h3 { font-size: 13px; }
+  .overview-copy p { font-size: 9px; }
+  .overview-photo { min-height: 112px; }
+}
