@@ -298,3 +298,145 @@ svg { display: block; }
   .overview-footer p { font-size: 11px; }
   .overview-footer .btn { align-self: flex-start; }
 }
+
+/* Mobile-first polish: keep movement photos whole and tighten the reading flow. */
+.workout-photo,
+.overview-photo,
+.exercise-art img {
+  object-fit: contain;
+  background: #f1edf4;
+}
+.overview-row {
+  grid-template-columns: 44px minmax(0, 1fr) 88px auto;
+  gap: 12px;
+  min-width: 0;
+}
+.overview-copy { min-width: 0; }
+.overview-copy p { line-height: 1.45; }
+.overview-photo {
+  width: 88px;
+  height: 88px;
+  aspect-ratio: 1;
+  border-radius: 12px;
+  border: 1px solid #eee9f2;
+}
+.overview-open { white-space: nowrap; }
+.exercise-art {
+  height: clamp(250px, 42vw, 460px);
+  background: radial-gradient(ellipse at center, #fff 0%, #f2eef5 78%);
+}
+.exercise-art img {
+  object-fit: contain;
+  object-position: center;
+}
+.video-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 54px;
+  margin-top: 12px;
+  padding: 12px 15px;
+  border: 1px solid #e6dcef;
+  border-radius: 14px;
+  background: #f1eaf8;
+  color: var(--purple-dark);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+}
+.video-link:hover { background: #e9def4; }
+.video-link svg:first-child { width: 20px; height: 20px; flex: 0 0 20px; }
+.video-link svg:last-child { width: 17px; height: 17px; margin-left: auto; flex: 0 0 17px; }
+.control-panel { padding: clamp(14px, 2.5vw, 22px); }
+.timer-card { margin-top: 12px; }
+.session-note { line-height: 1.55; }
+
+@media (max-width: 680px) {
+  .app-shell { padding-inline: 16px; }
+  .topbar { height: 64px; }
+  .home-wrap { padding-top: 14px; }
+  .prep-panel { padding: 16px; }
+  .prep-facts span { font-size: 10px; }
+  .prep-facts strong { font-size: 12px; }
+  .prep-note { font-size: 12px; }
+  .workout-list { gap: 12px; }
+  .workout-row { min-height: 0; grid-template-columns: 76px minmax(0, 1fr) auto; gap: 11px; padding: 10px; }
+  .workout-photo { width: 76px; height: 76px; border-radius: 10px; }
+  .workout-row .btn { grid-column: 3; grid-row: 1; align-self: center; margin: 0; min-height: 40px; padding-inline: 12px; }
+  .workout-row h3 { font-size: 15px; }
+  .workout-row p { font-size: 11px; line-height: 1.4; }
+  .session-top { padding: 12px 0 10px; }
+  .session-titlebar { align-items: center; }
+  .session-titlebar > div { min-width: 0; }
+  .session-titlebar h1 { font-size: clamp(25px, 7vw, 31px); }
+  .session-titlebar p { font-size: 13px; }
+  .session-time-chip { flex: 0 0 auto; gap: 5px; padding: 7px 9px; font-size: 10px; white-space: nowrap; }
+  .session-time-chip svg { width: 14px; height: 14px; }
+  .progress-track { margin-top: 13px; }
+  .progress-meta { font-size: 11px; }
+  .overview-intro { margin: 14px 0 10px; }
+  .overview-intro h2 { font-size: 20px; }
+  .overview-intro p { font-size: 12px; line-height: 1.45; }
+  .exercise-overview-list { gap: 8px; }
+  .overview-row {
+    grid-template-columns: 32px minmax(0, 1fr) 64px;
+    grid-template-areas: "number copy photo" ". actions photo";
+    column-gap: 9px;
+    row-gap: 5px;
+    padding: 10px;
+    border-radius: 14px;
+  }
+  .overview-number { grid-area: number; width: 30px; height: 30px; font-size: 11px; }
+  .overview-copy { grid-area: copy; align-self: center; }
+  .overview-copy h3 { font-size: 14px; line-height: 1.25; }
+  .overview-copy p { margin-top: 3px; font-size: 10px; line-height: 1.35; }
+  .overview-status { margin-top: 3px; font-size: 10px; }
+  .overview-photo { grid-area: photo; align-self: center; width: 64px; height: 64px; border-radius: 10px; }
+  .overview-open { grid-area: actions; justify-self: start; min-height: 34px; margin-top: 2px; padding-inline: 11px; font-size: 12px; }
+  .overview-footer { margin-top: 12px; padding: 13px; }
+  .exercise-panel { border-radius: 16px; }
+  .exercise-art { height: clamp(220px, 70vw, 340px); }
+  .exercise-art img { padding: 5px; }
+  .art-caption { left: 10px; bottom: 10px; font-size: 10px; }
+  .exercise-copy { padding: 15px; }
+  .exercise-copy h2 { margin-top: 7px; font-size: 27px; }
+  .exercise-prescription { font-size: 13px; line-height: 1.5; }
+  .control-panel { margin-top: 12px; padding: 12px; border-radius: 14px; }
+  .control-head { align-items: flex-start; }
+  .control-head .exercise-meta { font-size: 11px; }
+  .set-row { gap: 7px; margin-top: 11px; }
+  .set-dot { height: 42px; }
+  .timer-card { padding: 13px 10px 11px; }
+  .timer-time { margin: 3px 0 8px; font-size: clamp(48px, 15vw, 60px); }
+  .timer-actions { gap: 7px; }
+  .timer-actions .btn { min-height: 42px; padding-inline: 7px; font-size: 12px; }
+  .video-link { min-height: 50px; margin-top: 9px; padding: 10px 12px; font-size: 13px; }
+  .set-action { min-height: 44px; margin-top: 9px; }
+  .session-note { margin-top: 10px; padding-top: 10px; font-size: 11px; }
+  .muscle-list { margin-top: 13px; }
+  .detail-grid { grid-template-columns: 1fr; gap: 12px; margin-top: 17px; }
+  .detail-block { padding-top: 12px; }
+  .detail-block h3 { font-size: 14px; }
+  .detail-block p, .detail-block ol, .detail-block ul { font-size: 13px; line-height: 1.55; }
+  .session-nav { position: sticky; bottom: 7px; margin: 12px -3px 12px; padding: 6px; }
+  .session-nav .btn { min-height: 42px; font-size: 11px; }
+  .site-footer { margin-top: 24px; padding: 18px 0; }
+}
+
+@media (max-width: 380px) {
+  .app-shell { padding-inline: 12px; }
+  .workout-row { grid-template-columns: 60px minmax(0, 1fr); gap: 9px; }
+  .workout-photo { width: 60px; height: 68px; }
+  .workout-row .btn { grid-column: 2; grid-row: 2; justify-self: start; min-height: 34px; margin-top: 1px; }
+  .workout-row h3 { font-size: 14px; }
+  .session-time-chip { font-size: 0; padding: 8px; }
+  .overview-row { grid-template-columns: 28px minmax(0, 1fr) 56px; gap: 7px; padding: 9px; }
+  .overview-photo { width: 56px; height: 56px; }
+  .overview-number { width: 27px; height: 27px; }
+  .overview-copy h3 { font-size: 13px; }
+  .overview-copy p { font-size: 9px; }
+  .video-link { font-size: 12px; }
+  .timer-actions .btn { font-size: 11px; }
+  .session-nav .btn { font-size: 10px; padding-inline: 7px; }
+}
